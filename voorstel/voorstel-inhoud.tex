@@ -15,22 +15,45 @@
 \section{Inleiding}%
 \label{sec:inleiding}
 
-Waarover zal je bachelorproef gaan? Introduceer het thema en zorg dat volgende zaken zeker duidelijk aanwezig zijn:
+% Lead-in:
+Linux biedt gebruikers een grote mate van vrijheid om hun besturingssysteem aan te passen aan hun persoonlijke behoeften en werkwijzen. Gebruikers kunnen software installeren en verwijderen, systeemdiensten beheren en configuraties aanpassen. Verschillende Linux-distributies en technologieën bieden hiervoor eigen oplossingen, zoals package managers en declaratieve configuratiesystemen.
 
-\begin{itemize}
-  \item kaderen thema
-  \item de doelgroep
-  \item de probleemstelling en (centrale) onderzoeksvraag
-  \item de onderzoeksdoelstelling
-\end{itemize}
+% Probleemstelling:
+Deze mogelijkheden zijn echter niet noodzakelijk geïntegreerd in één samenhangend systeem waarmee gebruikers hun volledige werkomgeving op een modulaire manier kunnen samenstellen en beheren. Het toevoegen of verwijderen van functionaliteiten kan verschillende beheerhandelingen vereisen. Daarnaast moeten gebruikers rekening houden met afhankelijkheden tussen softwarecomponenten, conflicten en de invloed van systeemwijzigingen op andere onderdelen. Ook het tijdelijk activeren en deactiveren van functionaliteiten vormt een afzonderlijk aandachtspunt, aangezien het installeren van software niet automatisch betekent dat de bijbehorende systeemdiensten of configuraties op elk moment actief moeten zijn.
 
-Denk er aan: een typische bachelorproef is \textit{toegepast onderzoek}, wat betekent dat je start vanuit een concrete probleemsituatie in bedrijfscontext, een \textbf{casus}. Het is belangrijk om je onderwerp goed af te bakenen: je gaat voor die \textit{ene specifieke probleemsituatie} op zoek naar een goede oplossing, op basis van de huidige kennis in het vakgebied.
+Hierdoor ontstaat de vraag hoe een Linux-systeem ontworpen kan worden waarbij gebruikers hun systeemomgeving zelfstandig kunnen samenstellen uit afzonderlijke modules. Deze modules moeten niet alleen geïnstalleerd en verwijderd kunnen worden, maar ook onafhankelijk geactiveerd en gedeactiveerd kunnen worden. Tegelijkertijd moet de architectuur rekening houden met onderlinge afhankelijkheden, systeemintegratie, veiligheid en betrouwbaarheid.
 
-De doelgroep moet ook concreet en duidelijk zijn, dus geen algemene of vaag gedefinieerde groepen zoals \emph{bedrijven}, \emph{developers}, \emph{Vlamingen}, enz. Je richt je in elk geval op it-professionals, een bachelorproef is geen populariserende tekst. Eén specifiek bedrijf (die te maken hebben met een concrete probleemsituatie) is dus beter dan \emph{bedrijven} in het algemeen.
+Het ontbreken van een eigen, samenhangende beheerarchitectuur voor deze combinatie van functionaliteiten vormt het uitgangspunt van deze studie. Dit onderzoek beoogt een modulaire beheerlaag bovenop een bestaande Linux-distributie te ontwikkelen. Deze beheerlaag moet gebruikers toelaten hun systeemomgeving op een gecontroleerde manier samen te stellen en de functionaliteit ervan te beheren.
 
-Formuleer duidelijk de onderzoeksvraag! De begeleiders lezen nog steeds te veel voorstellen waarin we geen onderzoeksvraag terugvinden.
+De uitdaging bestaat erin een architectuur te ontwerpen en te implementeren die deze modulariteit mogelijk maakt zonder onnodige complexiteit of overhead te introduceren. Daarbij moet onderzocht worden welke invloed de voorgestelde architectuur heeft op de veiligheid, betrouwbaarheid en prestaties van het systeem.
 
-Schrijf ook iets over de doelstelling. Wat zie je als het concrete eindresultaat van je onderzoek, naast de uitgeschreven scriptie? Is het een proof-of-concept, een rapport met aanbevelingen, \ldots Met welk eindresultaat kan je je bachelorproef als een succes beschouwen?
+% Centraal onderzoeksvraag
+De kernvraag van dit onderzoek luidt als volgt:
+\begin{tcolorbox}[colback=yellow!10]
+    Hoe kan een modulaire Linux-systeemarchitectuur ontworpen en geïmplementeerd worden die gebruikers toelaat hun systeemomgeving samen te stellen en de functionaliteit ervan onafhankelijk te beheren via installeerbare en activeerbare modules, en welke invloed heeft deze architectuur op de veiligheid, betrouwbaarheid en prestaties van het systeem?
+\end{tcolorbox}
+
+% Deelvragen
+Hieronder wordt de onderzoeksvraag opgesplitst in een aantal deelvragen die zullen worden onderzocht om het probleem beter te begrijpen:
+
+\begin{enumerate}
+    \item Welke mogelijkheden bieden bestaande Linux-distributies en technologieën voor het modulair samenstellen en beheren van een systeemomgeving?
+    \item Welke beperkingen en uitdagingen bestaan er bij het installeren, verwijderen en beheren van afzonderlijke systeemcomponenten?
+    \item Welke uitdagingen ontstaan bij het beheren van afhankelijkheden en conflicten tussen verschillende systeemcomponenten?
+    \item Welke problemen kunnen ontstaan bij het dynamisch activeren en deactiveren van systeemfunctionaliteiten?
+    \item Welke veiligheids-, betrouwbaarheids- en prestatieaspecten moeten in aanmerking genomen worden bij een modulaire Linux-architectuur?
+\end{enumerate}
+
+De volgende deelvragen bouwen hierop verder en richten zich op de ontwikkeling en uitwerking van een geschikte oplossing:
+
+\begin{enumerate}[start=6]
+    \item Welke architectuur en technologieën zijn geschikt om een modulaire beheerlaag bovenop een bestaande Linux-distributie te ontwikkelen?
+    \item Hoe kan een modulearchitectuur ontworpen worden die het installeren, verwijderen, activeren en deactiveren van modules ondersteunt?
+    \item Hoe kunnen afhankelijkheden en conflicten tussen modules automatisch gedetecteerd en beheerd worden?
+    \item Hoe kunnen modules veilig integreren met het onderliggende Linux-systeem en de bijbehorende systeemdiensten?
+    \item Hoe kan een gebruiksvriendelijke interface ontwikkeld worden waarmee gebruikers hun modules kunnen beheren?
+    \item In welke mate voldoet de geïmplementeerde architectuur aan de vooropgestelde functionele en niet-functionele vereisten?
+\end{enumerate}
 
 %---------- Stand van zaken ---------------------------------------------------
 

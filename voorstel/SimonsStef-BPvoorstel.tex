@@ -8,6 +8,9 @@
 % Let op: kan enkel na toestemming van de bachelorproefcoördinator!
 \documentclass{hogent-article}
 
+\usepackage{enumitem} % meer enum-list opties
+\usepackage{tcolorbox} % deelvragen
+
 % Invoegen bibliografiebestand
 \addbibresource{voorstel.bib}
 
@@ -24,14 +27,17 @@
 
 \projectrepo{https://github.com/StefSimons/BachProef}
 
-
 \specialisation{System Software \& Software Architecture}
 \keywords{Linux, Operating Systems, Modulaire architectuur, Desktopomgeving, Resource management, Gebruikersmodi}
 
 \begin{document}
 
 \begin{abstract}
-  Hier schrijf je de samenvatting van je voorstel, als een doorlopende tekst van één paragraaf. Let op: dit is geen inleiding, maar een samenvattende tekst van heel je voorstel met inleiding (voorstelling, kaderen thema), probleemstelling en centrale onderzoeksvraag, onderzoeksdoelstelling (wat zie je als het concrete resultaat van je bachelorproef?), voorgestelde methodologie, verwachte resultaten en meerwaarde van dit onderzoek (wat heeft de doelgroep aan het resultaat?).
+  Moderne computers worden gebruikt voor zeer uiteenlopende activiteiten zoals gamen, sofwareontwikkeling en contentcreatie. Hiervoor bestaan gespecialiseerde Linux-distributies die elk een bepaald gebruiksscenario of doelgroep centraal stellen. Pop!\_OS richt zich bijvoorbeeld sterk op desktopgebruik en ontwikkeling, terwijl SteamOS geoptimaliseerd is voor gaming. Hierdoor kan een gebruiker geconfronteerd worden met verschillende systeemomgevingen of handmatige configuraties wanneer hij regelmatig tussen meerdere workflows wisselt.
+  
+  Dit onderzoek analyseert de haalbaarheid van een modulaire Linux-desktopomgeving waarin verschillende gebruikersmodi, zoals development en gaming, als afzonderlijke modules kunnen worden beheerd en geactiveerd. De literatuurstudie richt zich op de architectuur van Linux-besturingssystemen, modulaire softwarearchitecturen en Human-Computer Interaction. Op basis hiervan wordt een architectuur ontworpen en als proof-of-concept geïmplementeerd bovenop een bestaande Linux-distributie.
+  
+  Het prototype moet kunnen schakelen tussen verschillende gebruikersmodi en daarbij onder andere de desktopomgeving en systeemresources aanpassen. De evaluatie onderzoekt vervolgens in welke mate deze aanpak technisch haalbaar is en welke invloed de verschillende modi hebben op prestaties en gebruiksgemak. Het uiteindelijke doel is het onderzoeken van een modulaire desktoparchitectuur die verschillende gespecialiseerde gebruiksomgevingen binnen één systeem kan combineren.
 \end{abstract}
 
 \tableofcontents
